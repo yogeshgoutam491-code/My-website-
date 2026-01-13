@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yogesh Gautam | Public Service & Social Development</title>
+
+<style>
+*{box-sizing:border-box;}
+body{
+    margin:0;
+    font-family:'Segoe UI',Arial,sans-serif;
+    background:#f2f5f8;
+    color:#222;
+}
+
+/* ===== HEADER ===== */
+.main-header{
+    background:#ffd699;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+.header-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    flex-wrap:wrap;
+}
+.logo-text .name{
+    font-size:24px;
+    font-weight:700;
+    color:#0a2540;
+}
+.logo-text .tagline{
+    font-size:13px;
+    color:#555;
+}
+
+/* ===== MENU ===== */
+.menu{
+    display:flex;
+    gap:4px;
+    width:100%;
+}
+.menu a{
+    flex:1;
+    padding:8px 6px;
+    font-size:12px;
+    font-weight:600;
+    text-align:center;
+    border-radius:12px;
+    color:#fff;
+    text-decoration:none;
+}
+.menu a:nth-child(1){background:#ff6600;}
+.menu a:nth-child(2){background:#1976d2;}
+.menu a:nth-child(3){background:#fbc02d; color:#0a2540;}
+.menu a:nth-child(4){background:#388e3c;}
+.menu a:nth-child(5){background:#d32f2f;}
+.menu a:nth-child(6){background:#6a1b9a;}
+.menu a:hover{transform:scale(1.05);opacity:0.85;}
+.menu a.active{border:2px solid #000;}
+
+/* ===== HERO ===== */
+.hero{
+    background:linear-gradient(rgba(255,255,255,0.8),rgba(255,255,255,0.8)),
+    url('https://images.unsplash.com/photo-1509099836639-18ba1795216d');
+    background-size:cover;
+    background-position:center;
+    padding:90px 20px;
+}
+.hero-box{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.hero img{
+    width:190px;
+    height:190px;
+    border-radius:50%;
+    border:6px solid #ff9800;
+    object-fit:cover;
+    background:#fff;
+    margin-right:40px;
+}
+.hero-text h2{font-size:36px;color:#0a2540;}
+.hero-text h4{color:#ff9800;margin:10px 0;}
+.hero-text p{max-width:600px;line-height:1.7;color:#333;}
+
+/* ===== SECTIONS ===== */
+section{
+    max-width:1100px;
+    margin:40px auto;
+    background:#fff;
+    padding:40px;
+    border-radius:14px;
+    box-shadow:0 8px 22px rgba(0,0,0,.08);
+}
+section h3{text-align:center;color:#0a2540;font-size:28px;margin-bottom:20px;}
+
+/* ===== ABOUT (INTRODUCTION) BJP LIGHT BACKGROUND ===== */
+#about{background:#fff3e0;}
+
+/* ===== CARDS ===== */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+.card{
+    background:#f8fafc;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    border-top:4px solid #ff9800;
+    font-weight:500;
+}
+
+/* ===== GALLERY SLIDER (BJP LIGHT BACKGROUND) ===== */
+#gallery{
+    background:#fff3e0;
+    padding:20px 10px;
+    border-radius:12px;
+}
+.gallery{
+    display:flex;
+    overflow-x:auto;
+    gap:15px;
+    scroll-behavior:smooth;
+    padding-bottom:10px;
+}
+.gallery::-webkit-scrollbar{
+    height:8px;
+}
+.gallery::-webkit-scrollbar-thumb{
+    background:#ff9800;
+    border-radius:4px;
+}
+.gallery img{
+    flex:0 0 auto;
+    width:220px;
+    height:150px;
+    border-radius:12px;
+    object-fit:cover;
+    box-shadow:0 4px 15px rgba(0,0,0,.1);
+    transition:transform .3s ease;
+}
+.gallery img:hover{transform:scale(1.05);}
+
+/* ===== VISION SECTION BJP LIGHT BACKGROUND ===== */
+#vision{background:#fff3e0;padding:30px 20px;border-radius:12px;}
+
+/* ===== FOCUS SECTION BJP LIGHT BACKGROUND ===== */
+#focus{background:#fff3e0;padding:30px 20px;border-radius:12px;}
+
+/* ===== CONTACT SECTION BJP LIGHT BACKGROUND ===== */
+#contact{background:#fff3e0;padding:30px 20px;border-radius:12px;}
+.contact p{text-align:center;font-size:16px;}
+
+/* ===== FOOTER DARK BJP ===== */
+footer{
+    background:#e65100; /* Dark saffron */
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    font-weight:600;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+    .header-container{flex-direction:column;align-items:flex-start;}
+    .menu{justify-content:space-between;width:100%;padding:10px 0;}
+    .menu a{font-size:10px;padding:6px 4px;}
+    .hero-box{flex-direction:column;text-align:center;}
+    .hero img{margin:0 0 25px;}
+    .gallery img{width:160px;height:120px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+  <div class="header-container">
+    <div class="logo-text">
+      <div class="name"><b>Yogesh Gautam</b></div>
+      <div class="tagline">Public Service & Social Development</div>
+    </div>
+    <nav class="menu">
+      <a href="#hero" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#vision">Vision</a>
+      <a href="#focus">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="hero">
+  <div class="hero-box">
+    <img src="yogesh.jpg" alt="Yogesh Gautam">
+    <div class="hero-text">
+      <h2>Yogesh Gautam</h2>
+      <h4>Young Social Worker | Public Service</h4>
+      <p>Committed to public welfare, transparent leadership and inclusive development with honesty and dedication.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h3>Introduction</h3>
+  <p style="text-align:justify;line-height:1.8;">
+    My name is <strong>Yogesh Gautam</strong>. a dedicated social worker committed to the welfare of society and the development of all. I strongly believe in honest and transparent leadership and strive to make a positive impact through my work.
+  </p>
+</section>
+
+<!-- GALLERY SLIDER -->
+<section id="gallery">
+  <h3>Gallery</h3>
+  <div class="gallery">
+    <img src="1.jpg" alt="Gallery Image 1">
+    <img src="2.jpg" alt="Gallery Image 2">
+    <img src="3.jpg" alt="Gallery Image 3">
+    <img src="4.jpg" alt="Gallery Image 4">
+    <img src="5.jpg" alt="Gallery Image 5">
+  </div>
+</section>
+
+<!-- VISION -->
+<section id="vision">
+  <h3>Vision & Mission</h3>
+  <div class="cards">
+    <div class="card"><b>Strong & Educated Society</b><p>Promoting education and social awareness for a better future.</p></div>
+    <div class="card"><b>Transparent Leadership</b><p>Ensuring honesty, accountability and people-centric governance.</p></div>
+    <div class="card"><b>Youth Empowerment</b><p>Encouraging youth participation in leadership and social development.</p></div>
+    <div class="card"><b>Inclusive Development</b><p>Creating equal opportunities for all sections of society.</p></div>
+  </div>
+</section>
+
+<!-- FOCUS -->
+<section id="focus">
+  <h3>Key Focus Areas</h3>
+  <div class="cards">
+    <div class="card"><b>Education</b><p>Promoting quality education, awareness and equal learning opportunities for all.</p></div>
+    <div class="card"><b>Employment</b><p>Supporting skill development and creating employment opportunities for youth.</p></div>
+    <div class="card"><b>Social Welfare</b><p>Working for the welfare of underprivileged sections and overall social upliftment.</p></div>
+    <div class="card"><b>Public Support</b><p>Providing guidance, assistance and timely support to people in need.</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h3>Contact</h3>
+  <p>📞 Mobile: 8193977153</p>
+  <p>📧 Email: yogeshgoutam491@gmail.com</p>
+  <p>📍 Address: Brahmmabad Shikohabad, Firozabad District, Uttar Pradesh</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Yogesh Gautam | All Rights Reserved
+</footer>
+
+</body>
+</html>
